@@ -13,7 +13,8 @@ inicio
     desconto <- subtotal * 10 / 100
     fimse
     total <- subtotal - desconto
-     escreval("Subtotal: R$", subtotal," Desconto: R$", desconto, " Total a pagar: R$", total)
-    
+     escreval("Subtotal R$:", subtotal )
+     escreval("Desconto R$:", desconto)
+     escreval("Total a pagar R$:", total)
     
 fimalgoritmo
